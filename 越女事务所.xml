@@ -1,132 +1,186 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>越女事务所</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>越女事务所</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Thu, 13 Nov 2025 14:06:13 +0000</lastBuildDate>
-    <item>
-      <title>经济下行期，命很好的人</title>
-      <link>https://mp.weixin.qq.com/s/PQkqVJu3kk6aAn9nYjstfQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/PQkqVJu3kk6aAn9nYjstfQ</guid>
-      <pubDate>Sun, 09 Nov 2025 19:46:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>哭成了狗</title>
-      <link>https://mp.weixin.qq.com/s/EKa8ejl0l0JYgRT50rjMSw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/EKa8ejl0l0JYgRT50rjMSw</guid>
-      <pubDate>Thu, 06 Nov 2025 22:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>霸凌...</title>
-      <link>https://mp.weixin.qq.com/s/eEFGERr5Sfo2t4Z8fqGUAQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/eEFGERr5Sfo2t4Z8fqGUAQ</guid>
-      <pubDate>Wed, 05 Nov 2025 21:33:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>哈哈，该死的肌肉记忆</title>
-      <link>https://mp.weixin.qq.com/s/h3EsO6RAHdewsFc9zSgw7Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/h3EsO6RAHdewsFc9zSgw7Q</guid>
-      <pubDate>Tue, 04 Nov 2025 22:32:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>人仰马翻</title>
-      <link>https://mp.weixin.qq.com/s/cJs2V0onyq3YWO5xZRhFUg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/cJs2V0onyq3YWO5xZRhFUg</guid>
-      <pubDate>Mon, 03 Nov 2025 21:22:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>吓人，黄金加税了？</title>
-      <link>https://mp.weixin.qq.com/s/-J9hsiFSo8-Ibss78DmLjQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/-J9hsiFSo8-Ibss78DmLjQ</guid>
-      <pubDate>Sun, 02 Nov 2025 19:16:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>侮辱性极强</title>
-      <link>https://mp.weixin.qq.com/s/n3OSAGpHOp0obSQJAh4imQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/n3OSAGpHOp0obSQJAh4imQ</guid>
-      <pubDate>Thu, 13 Nov 2025 19:52:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今天请假不更新哈。我、我娃、我妈都生病了。 我今天带上了口罩，我妈还自讨苦吃带上了N95。娃指着我们的脸说：“姥姥也发烧了，妈妈也发烧了，我也感冒了，哈哈哈。”[发抖] （今晚不翻留言啦）</title>
-      <link>https://mp.weixin.qq.com/s/xAjKBnSZWtpC0KW649xXog</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/xAjKBnSZWtpC0KW649xXog</guid>
-      <pubDate>Wed, 12 Nov 2025 22:34:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>拉冒烟了</title>
-      <link>https://mp.weixin.qq.com/s/nNSKApZZNPzh3kYyP16gAw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/nNSKApZZNPzh3kYyP16gAw</guid>
-      <pubDate>Wed, 12 Nov 2025 19:09:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>操碎了心</title>
-      <link>https://mp.weixin.qq.com/s/zpjE-2UZkKEzrQDkjM7ZpQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/zpjE-2UZkKEzrQDkjM7ZpQ</guid>
-      <pubDate>Tue, 11 Nov 2025 20:20:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>开挂</title>
-      <link>https://mp.weixin.qq.com/s/bpe3U7yTaorDO6NDOp9xeA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/bpe3U7yTaorDO6NDOp9xeA</guid>
-      <pubDate>Mon, 10 Nov 2025 20:26:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>最新保险清单，来了</title>
-      <link>https://mp.weixin.qq.com/s/C3mqyFd2YrwBsBf1Nz3_dA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/C3mqyFd2YrwBsBf1Nz3_dA</guid>
-      <pubDate>Fri, 31 Oct 2025 16:07:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>啊，茅子也扛不住了</title>
-      <link>https://mp.weixin.qq.com/s/Q7_XxG30D-Moo_r8vmGp2Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Q7_XxG30D-Moo_r8vmGp2Q</guid>
-      <pubDate>Wed, 29 Oct 2025 19:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>第一波止盈开始了</title>
-      <link>https://mp.weixin.qq.com/s/ggBY8rC5YgDiZ-p_lx2clw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/ggBY8rC5YgDiZ-p_lx2clw</guid>
-      <pubDate>Tue, 28 Oct 2025 20:25:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>捞了一把大的，赚50%</title>
-      <link>https://mp.weixin.qq.com/s/aMlA0S7H9IvkPE0se0liow</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/aMlA0S7H9IvkPE0se0liow</guid>
-      <pubDate>Mon, 27 Oct 2025 20:09:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今年的风口，造富明显</title>
-      <link>https://mp.weixin.qq.com/s/RM7qy3JWUDWEnyOqPNJUdA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/RM7qy3JWUDWEnyOqPNJUdA</guid>
-      <pubDate>Sun, 26 Oct 2025 21:19:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>五年大剧本，写好了</title>
-      <link>https://mp.weixin.qq.com/s/Ut9rUlomxY6lw_q6v1SoRA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Ut9rUlomxY6lw_q6v1SoRA</guid>
-      <pubDate>Thu, 23 Oct 2025 21:37:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>3000元补贴，薅到手</title>
-      <link>https://mp.weixin.qq.com/s/A_sMRIt7BQ8KTyuxhuMwZw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/A_sMRIt7BQ8KTyuxhuMwZw</guid>
-      <pubDate>Wed, 22 Oct 2025 21:58:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>这代价，惨痛…</title>
-      <link>https://mp.weixin.qq.com/s/e7jYWIBh3StBzD7THFWNYw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/e7jYWIBh3StBzD7THFWNYw</guid>
-      <pubDate>Tue, 21 Oct 2025 21:28:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>撸了上万块，手把手教套利</title>
-      <link>https://mp.weixin.qq.com/s/fs3zUwKIrAXd0VmsAUGfMA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/fs3zUwKIrAXd0VmsAUGfMA</guid>
-      <pubDate>Mon, 20 Oct 2025 22:47:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>越女事务所</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>越女事务所 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Mon, 30 Nov 2026 20:59:20 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>憋了几个月，终于舒爽了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516264&amp;idx=1&amp;sn=fdafaa911111dea3cd03016270b899b6&amp;chksm=c3bbc8cd9bc1c5a83a75261a9e0079bf5a8228b591b379cb705716ab177fd8397146460de883</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516264:1</guid>
+<pubDate>Mon, 30 Nov 2026 18:48:57 +0800</pubDate>
+<author>是夏夏啊</author>
+<description>2026年11月30日 18:48</description>
+</item>
+<item>
+<title>吓人，吃顿饭花了几十万</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516259&amp;idx=1&amp;sn=b83f1c253a915149a9cee3373239c730&amp;chksm=c33fd5e81285f0413f91afa46c3d249ca2c1a02e6c26c3582ac880df784e64af8a7913eeee0c</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516259:1</guid>
+<pubDate>Sun, 29 Nov 2026 19:05:16 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月29日 19:05</description>
+</item>
+<item>
+<title>这两天在东南亚，吹吹海风放空自己。下午海边掏出手机一看股市，有点恍惚，以为自己被海风吹傻了。\n\n今天高级会议第一次提到了“国家队”三个字（以往高层从没使用过这个说法），说国家队要加力发挥稳市作用，要提供充足流动性保障。股市立刻狂暴反弹了。\n\n连跌这么久，总算熬到这一刻。可真太不容易了。\n\n这次和朋友来巴厘岛游玩，粗粗看了看当地房地产情形，得知了一个趣闻。因为旅游业红红火火，当地物价、租金上涨，巴厘岛正在闹涨工资。明年当地最低工资会提高大约40%，这真是一个非常大的跳涨。\n\n接下来会转道去香港。内地理财利息太低了，肉都在一个锅里，味道相似。我打算看看香港的人民币理财。\n\n（不选留言了，大伙早点休息。周末可以开开心心了，大涨一天，周末开心三天[调皮]）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516252&amp;idx=1&amp;sn=f1cccb379725929f22ab1e5f412a2575&amp;chksm=c3da6416ee7f75552d6ab0871b891f2ab3a00bd9f0569ff8d9610e7c570adb064d4355670461</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516252:1</guid>
+<pubDate>Fri, 27 Nov 2026 21:24:43 +0800</pubDate>
+<author>阅读 10万+</author>
+<description>11月27日</description>
+</item>
+<item>
+<title>诅咒又灵验了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516250&amp;idx=1&amp;sn=14480219bb657bddcf95128a990f72ac&amp;chksm=c3ec9208030bf6a86f335e376d6d7482f15719e57612ef77e7dbe619dbb52e2cf141505ec9c3</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516250:1</guid>
+<pubDate>Wed, 25 Nov 2026 20:44:11 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月25日 20:44</description>
+</item>
+<item>
+<title>英伟达居然、竟然恢复了黄仁勋的CEO职务，股市的苦日子要告一段落了么…[发呆]</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516236&amp;idx=1&amp;sn=e84b3e36dba2a5bd3af5cfed26f34789&amp;chksm=c3be24188069c507c34a0282e140291323e517b23ce37a47ed4015f107dff76a3e53ea8ba5fc</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516236:1</guid>
+<pubDate>Mon, 23 Nov 2026 22:09:28 +0800</pubDate>
+<author>阅读 10万+</author>
+<description>11月23日</description>
+</item>
+<item>
+<title>每天200来块，手工打字挣钱...</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516235&amp;idx=1&amp;sn=10867f8bb990cd980dab27861ea64919&amp;chksm=c30cb7d441ad2324f157893479b9663c044fb976e816e8fd31500003fceb57a543d639b765ff</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516235:1</guid>
+<pubDate>Mon, 23 Nov 2026 18:26:31 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月23日 18:26</description>
+</item>
+<item>
+<title>打我7天了，应该没劲了吧...</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516218&amp;idx=1&amp;sn=af2684dd75898fd69e7ba81a0629e7ba&amp;chksm=c38153f54648b0c728301cbd863084c88800091dd09e077c4272032a709db58661c16e52ddf0</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516218:1</guid>
+<pubDate>Sun, 22 Nov 2026 19:26:29 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月22日 19:26</description>
+</item>
+<item>
+<title>想安慰安慰大伙儿，做做SPA。但最近这种股市回调级别，我也有点儿维持不住人形了。\n\n一个破碎的我，怎么安慰一个破碎的你。\n\n不仅是A股跌，近期美股跌，黄金跌，债券跌，银行理财跌，房价跌...还有什么是红的？\n\n只有眼眶是红的了。\n\n。。。\n\n阿Q精神一点儿，大家都在亏，自己亏点儿，也不算啥了。\n\n队伍都在退步，我也不曾独自输钱。\n\n当下市场流动性不足，许多股票和指数跌过头了。这种情形下的浮亏，有一天也将还回来，时间会治愈一切。\n\n周末了，账户不会再扣款，可以好好休息两天了。咱们先收拾好情绪，好好过自己的小日子，用心陪伴家人[调皮]\n\n(不翻留言了，就碎碎念几句）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516213&amp;idx=1&amp;sn=c2926d66bd6122262186f09e1b2b68eb&amp;chksm=c3866cb90234a1ff4bbcba13665fc2cf601e974ae935eb166021a88edc7645c8008619b9668c</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516213:1</guid>
+<pubDate>Fri, 20 Nov 2026 19:16:55 +0800</pubDate>
+<description></description>
+</item>
+<item>
+<title>薅了一只大肥羊，1000多块</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516198&amp;idx=1&amp;sn=947fba76a99a7a1976b56798b35cf393&amp;chksm=c364e1a93290d31bb40b95a39443ac64ec2982dac875bb68a20879e76b9466144ebfe927949a</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516198:1</guid>
+<pubDate>Thu, 19 Nov 2026 19:40:39 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月19日 19:40</description>
+</item>
+<item>
+<title>14万块钱，买下一个医院</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516188&amp;idx=1&amp;sn=6096e7adc81a9f4f266ccf17b5e48238&amp;chksm=c3fc98a4fbe783cfbe11141c4a4742f97e967a7b747c42e46f648de3ec40b00eb73daed2f6e1</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516188:1</guid>
+<pubDate>Wed, 18 Nov 2026 19:55:00 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月18日 19:55</description>
+</item>
+<item>
+<title>只剩1个月了，最大悬念</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516154&amp;idx=1&amp;sn=8fdb986ae320a6b70360b6ed900917a0&amp;chksm=c359be2209976047e7ae4b108bda695cf96d436b3f85062dfa8c111e16d46e7be36e9e90f415</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516154:1</guid>
+<pubDate>Thu, 12 Nov 2026 20:27:00 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月12日 20:27</description>
+</item>
+<item>
+<title>捡福利了，400元</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516140&amp;idx=1&amp;sn=486c90c68456e48e96ee1908f59d5d4c&amp;chksm=c314a7ed335d482802d0c8783eac4670b6d798242b258a3e7ebb8cc91f86c7c7a0b50a995c00</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516140:1</guid>
+<pubDate>Wed, 11 Nov 2026 20:15:42 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月11日 20:15</description>
+</item>
+<item>
+<title>全世界最挣钱的黄牛</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516132&amp;idx=1&amp;sn=7cefab12b278236497f6fd2c7d847e42&amp;chksm=c33f05b1c0980ecfc6b96063dc999c22b9d67409adfe86e9f0a1455060cfc3c6515f30db1261</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516132:1</guid>
+<pubDate>Mon, 09 Nov 2026 18:44:29 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月9日 18:44</description>
+</item>
+<item>
+<title>邪念压不住了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516128&amp;idx=1&amp;sn=b0b9e3e9b6b11beb60a91dbd7a574421&amp;chksm=c38d7d8094fefb87344fb1f6d77648c34b2fb07251c80e0c9105c613ff7315fccce6f86a5369</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516128:1</guid>
+<pubDate>Sun, 08 Nov 2026 19:38:00 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月8日 19:38</description>
+</item>
+<item>
+<title>中年人降薪40%</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516111&amp;idx=1&amp;sn=42d2081c0832525526071df3810d6ce4&amp;chksm=c3b75314865d91e099e34092e6ca043d32d7553f277d84819ee6d4b5b536bd0781a7d13513fd</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516111:1</guid>
+<pubDate>Thu, 05 Nov 2026 20:08:49 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月5日 20:08</description>
+</item>
+<item>
+<title>噩耗...晚5年退休</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516094&amp;idx=1&amp;sn=825bb77353578e9d9346f3fa01cf10af&amp;chksm=c314f5c3eee976cd563f91c23473384cda9fb038e7b1e8c9377fc98ddd09e2af21f41655b6c2</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516094:1</guid>
+<pubDate>Wed, 04 Nov 2026 19:37:24 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月4日 19:37</description>
+</item>
+<item>
+<title>47万，说没就没</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516074&amp;idx=1&amp;sn=39c85c215f078589e4337787fa6c8650&amp;chksm=c3db38bcee48de192b2cb54b7545c5d4514d5390036c785d16c411ccac78ed2547e2d495ddcd</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516074:1</guid>
+<pubDate>Mon, 02 Nov 2026 19:57:00 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月2日 19:57</description>
+</item>
+<item>
+<title>悬着的心，碎了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516067&amp;idx=1&amp;sn=21fdbc69fd76cba51ce57ebafaf1bbf0&amp;chksm=c31d2a9830a545edc4a07cd793afe8695fca415ef59c4f198a85f168768cb3b20d5a7fd3e88e</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516067:1</guid>
+<pubDate>Sun, 01 Nov 2026 19:39:32 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年11月1日 19:39</description>
+</item>
+<item>
+<title>大哥救了我狗命...</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516054&amp;idx=1&amp;sn=b962d6cb0aa1c9dcf316e8d31ae56196&amp;chksm=c3678b9f8c6fb427c30ee2fa1c982f525e440249c0e4c3e2720432cf4a08420a4d0b224772a2</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516054:1</guid>
+<pubDate>Thu, 29 Oct 2026 18:50:00 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年10月29日 18:50</description>
+</item>
+<item>
+<title>接到电话，又有熟人买房了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516044&amp;idx=1&amp;sn=d94519a2681ac6ed493d0d6128e2dec7&amp;chksm=c34b345e2b0baad48085bb13350ee997d9306e05154e363b0afcf60683b948f46ca8c72a339e</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516044:1</guid>
+<pubDate>Wed, 28 Oct 2026 20:12:57 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年10月28日 20:12</description>
+</item>
+<item>
+<title>买到了诱人国债，2.2%超安心</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516038&amp;idx=1&amp;sn=2c147996e707e3bb1b3b7dd53aa30882&amp;chksm=c316d429a78cf3084a45a6e4bb6e119ef5cc88dba29cf4f18fe78f10a800cc1f171c32b7571c</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516038:1</guid>
+<pubDate>Mon, 26 Oct 2026 18:03:26 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年10月26日 18:03</description>
+</item>
+<item>
+<title>吓一跳...我这账单太烧钱</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzkzODYxNzU5Mw==&amp;mid=2247516028&amp;idx=1&amp;sn=97cb09d61a0c2d58504ad4d53800546e&amp;chksm=c351707b9e37ea2fc94afa80e375bb117a25e54f6de4c6b284e0dc3cfe584b716e57d6d9f2bd</link>
+<guid isPermaLink="false">yuenv:MzkzODYxNzU5Mw==:2247516028:1</guid>
+<pubDate>Sun, 25 Oct 2026 19:58:35 +0800</pubDate>
+<author>是夏夏呀</author>
+<description>2026年10月25日 19:58</description>
+</item>
+</channel>
 </rss>

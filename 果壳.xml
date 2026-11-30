@@ -1,132 +1,411 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>果壳</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>果壳</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Thu, 23 Oct 2025 12:21:55 +0000</lastBuildDate>
-    <item>
-      <title>把快递纸箱囤在家里的人，悄悄吸入了更多甲醛……</title>
-      <link>https://mp.weixin.qq.com/s/Nug9Inab10lTZNBB0l_v0w</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Nug9Inab10lTZNBB0l_v0w</guid>
-      <pubDate>Thu, 23 Oct 2025 16:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>为什么五星酒店的被子总比家里的更舒服？</title>
-      <link>https://mp.weixin.qq.com/s/tFbU0NWyzm54yniFiyHGWQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/tFbU0NWyzm54yniFiyHGWQ</guid>
-      <pubDate>Thu, 23 Oct 2025 16:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>这双今冬爆火的“室内长靴”，凭什么让男女老少纷纷上头？</title>
-      <link>https://mp.weixin.qq.com/s/piJRiOTaCDToanEtw999-A</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/piJRiOTaCDToanEtw999-A</guid>
-      <pubDate>Thu, 23 Oct 2025 16:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>一夜入冬，中产标配的“北京市服”，凭什么统一全国审美？</title>
-      <link>https://mp.weixin.qq.com/s/KXh7MV5D_w_3iwii6aB8hg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/KXh7MV5D_w_3iwii6aB8hg</guid>
-      <pubDate>Thu, 23 Oct 2025 12:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>好变态！但我好喜欢</title>
-      <link>https://mp.weixin.qq.com/s/EuUBgkSyCJsCgfFMOCx2gA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/EuUBgkSyCJsCgfFMOCx2gA</guid>
-      <pubDate>Thu, 23 Oct 2025 12:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>因工业需求量大，中国培育宝石疯狂扩产，一不小心击垮了全球顶奢珠宝价格！</title>
-      <link>https://mp.weixin.qq.com/s/TVzdQUOrQwDPClPSKAll_Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/TVzdQUOrQwDPClPSKAll_Q</guid>
-      <pubDate>Thu, 23 Oct 2025 12:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>不撕拉不硬挤！竟然能让黑头乖乖出来？这感觉真的爽飞了</title>
-      <link>https://mp.weixin.qq.com/s/s7ow75CiI36spigTRjeKcQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/s7ow75CiI36spigTRjeKcQ</guid>
-      <pubDate>Wed, 22 Oct 2025 20:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>大学的“外卖垄断”快把学生饿疯了，“外卖进了高校就像人进了缅北”</title>
-      <link>https://mp.weixin.qq.com/s/o2vYdCLcPiU6AV4mlGzlrQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/o2vYdCLcPiU6AV4mlGzlrQ</guid>
-      <pubDate>Wed, 22 Oct 2025 20:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>旧世界猫像法棍，新世界猫像吐司，小猫还有这种区别？</title>
-      <link>https://mp.weixin.qq.com/s/-6LQsys6vLYlZpwIlnlcCg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/-6LQsys6vLYlZpwIlnlcCg</guid>
-      <pubDate>Wed, 22 Oct 2025 16:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>真的，千万别饭后立马用冲牙器……</title>
-      <link>https://mp.weixin.qq.com/s/z2e5W46sdSZMunx4LkD6zA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/z2e5W46sdSZMunx4LkD6zA</guid>
-      <pubDate>Wed, 22 Oct 2025 16:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>喜欢花小钱办大事的抠门儿年轻人，都在用海底捞同款</title>
-      <link>https://mp.weixin.qq.com/s/zfkFkAcwTwFfg9FI34MGmw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/zfkFkAcwTwFfg9FI34MGmw</guid>
-      <pubDate>Wed, 22 Oct 2025 16:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>服务员端上来这个，是先吃还是先跑？</title>
-      <link>https://mp.weixin.qq.com/s/rPbSfA4mJJNcK7sAiLdQnw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/rPbSfA4mJJNcK7sAiLdQnw</guid>
-      <pubDate>Wed, 22 Oct 2025 12:04:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>下雨天不想穿雨鞋，那还能穿什么鞋防雨水?</title>
-      <link>https://mp.weixin.qq.com/s/LWc_EVziq3HoFwJJp417lw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/LWc_EVziq3HoFwJJp417lw</guid>
-      <pubDate>Wed, 22 Oct 2025 12:04:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>现在的成年人，流行穿 “童装” 富养自己？</title>
-      <link>https://mp.weixin.qq.com/s/kyeM4zP00_vPQxKg_YS80g</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/kyeM4zP00_vPQxKg_YS80g</guid>
-      <pubDate>Wed, 22 Oct 2025 12:04:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>每年在故宫排大队的年轻人，可能不是来逛的......</title>
-      <link>https://mp.weixin.qq.com/s/-Irqh52yR6MB8jAqtXbY9Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/-Irqh52yR6MB8jAqtXbY9Q</guid>
-      <pubDate>Tue, 21 Oct 2025 20:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>医生问我吃了哪些菜，还当着我的面联系了餐馆工作人员</title>
-      <link>https://mp.weixin.qq.com/s/p2ySWfuePPZ1xZTMUgSFmw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/p2ySWfuePPZ1xZTMUgSFmw</guid>
-      <pubDate>Tue, 21 Oct 2025 20:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>亚马逊云服务宕机，我家的猫饿了整整一天</title>
-      <link>https://mp.weixin.qq.com/s/mRQHYpJfDbC8uKORrd_NzA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/mRQHYpJfDbC8uKORrd_NzA</guid>
-      <pubDate>Tue, 21 Oct 2025 16:17:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>为什么人到中年爱长斑？当我决定与它和解，它却淡了......</title>
-      <link>https://mp.weixin.qq.com/s/aP_j6zF97WO7N__K811vvw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/aP_j6zF97WO7N__K811vvw</guid>
-      <pubDate>Tue, 21 Oct 2025 16:17:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>懂性价比的年轻人，开始抢奶奶的衣服过冬？</title>
-      <link>https://mp.weixin.qq.com/s/3EWw8C2VFJ5JZUk8pGm63g</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/3EWw8C2VFJ5JZUk8pGm63g</guid>
-      <pubDate>Tue, 21 Oct 2025 16:17:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>结婚对象父母的寿命，关乎你的寿命和健康</title>
-      <link>https://mp.weixin.qq.com/s/0wN1-0-zU7eAbef5gZ2epQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/0wN1-0-zU7eAbef5gZ2epQ</guid>
-      <pubDate>Tue, 21 Oct 2025 12:04:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>果壳</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>果壳 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Mon, 30 Nov 2026 13:18:02 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>医生说了她不信，AI说了她才听：一位72岁老人的康复故事</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384305&amp;idx=1&amp;sn=8bee554a939f5edb7b84a6fe569b0462&amp;chksm=5c69042f95c1a4a0618cc8c0fc48784f0f250a035daad0277df8d6e7312ba746365a33071457</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384305:1</guid>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0800</pubDate>
+<author>见文末</author>
+<description>2026年11月30日 10:00</description>
+</item>
+<item>
+<title>为什么3M新雪丽绒，湿冷天比羽绒还暖？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384305&amp;idx=2&amp;sn=fc0e7005859152bcbc51fdd060cef0bc&amp;chksm=5c0e49198487cc10c9462acf8dd074d059778a7d61eee32606d81b0270f19f29c243313de23c</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384305:2</guid>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0800</pubDate>
+<author>买手雅倩</author>
+<description>2026年11月30日 10:00</description>
+</item>
+<item>
+<title>笑不活了，天价的祖母绿，被中国人打下来了......</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384302&amp;idx=1&amp;sn=d8bdc583737c9df6ef0fd553728f8aa0&amp;chksm=5c943c9d4f63d7248d38dafe79d80e78fd3ae89d156d07a40b0b8ea3f73237288dbee2772a10</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384302:1</guid>
+<pubDate>Sun, 29 Nov 2026 16:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月29日 16:00</description>
+</item>
+<item>
+<title>如果身上没有这个特征，非常建议你不要开快车</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384302&amp;idx=2&amp;sn=3796461278fb1b787631492900865dc0&amp;chksm=5c52f076dd90b81eca1e72e3cf7f44f95f43968fcefa41baa8df120797938aa32a3f0d928a8d</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384302:2</guid>
+<pubDate>Sun, 29 Nov 2026 16:00:00 +0800</pubDate>
+<author>环球科学</author>
+<description>2026年11月29日 16:00</description>
+</item>
+<item>
+<title>人生建议：把啤酒可乐换成它！一口封神！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384301&amp;idx=1&amp;sn=d8ea8b59a0c3bd37e9428ab1d4498a8f&amp;chksm=5ccd732a61a4fd29e8bf890aeaafbcfd7fe08dcd47bb1227df1a8f37f12216c00ef2174641e4</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384301:1</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月29日 12:00</description>
+</item>
+<item>
+<title>公园里捞出的东西，越来越离谱了……</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384301&amp;idx=2&amp;sn=68c1bee2ea0e748572feb71d07ce2921&amp;chksm=5c5a58722cdd9babe24064d27a5c1e33737b5d6f5260f2c4b76e0acf32ed114bcb20437ed58c</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384301:2</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月29日 12:00</description>
+</item>
+<item>
+<title>为什么厉娜记得许飞告密，却不记得许飞给她写过歌？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384300&amp;idx=1&amp;sn=f87744ac8493ca10d223682fdc3b8a64&amp;chksm=5c4712d61771ced0bcbb26108952d97435751e0f0bee5621fae23ddda9f89dc26326e233f49c</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384300:1</guid>
+<pubDate>Sun, 29 Nov 2026 10:00:00 +0800</pubDate>
+<author>Margaret</author>
+<description>2026年11月29日 10:00</description>
+</item>
+<item>
+<title>听劝！电饭煲出现这个情况，真会影响健康，赶紧换！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384300&amp;idx=2&amp;sn=69b629d1101235d4a4239be3a2bb75e3&amp;chksm=5cec50a42a3f5a8fc71e2e2b1aa2ec21eac074f6046f34ee8b0869dc2102a124cbb6c5954cc0</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384300:2</guid>
+<pubDate>Sun, 29 Nov 2026 10:00:00 +0800</pubDate>
+<author>掌柜</author>
+<description>2026年11月29日 10:00</description>
+</item>
+<item>
+<title>潮汕牛肉丸：牛肉丸里没有牛肉，你们疯了吧？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384255&amp;idx=1&amp;sn=893f994f0452a43c1731295213497ca5&amp;chksm=5cf5db2a5b4bfdb67b31dce9037d67ce7973c5d82f605d16fb3b8dee135bc75e15fd9f5e6bfd</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384255:1</guid>
+<pubDate>Sat, 28 Nov 2026 16:00:00 +0800</pubDate>
+<author>喵先森</author>
+<description>2026年11月28日 16:00</description>
+</item>
+<item>
+<title>这个动作喝饮料，相当于给水接种细菌，很多人都在做！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384255&amp;idx=2&amp;sn=33cdd4733280b2ce996b3d29d1e88eac&amp;chksm=5cfe40482df95710f7dc32179d08b7abf64c1f05df8457516ed3044baff18b8c201b9b7a53e7</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384255:2</guid>
+<pubDate>Sat, 28 Nov 2026 16:00:00 +0800</pubDate>
+<author>一只瓜</author>
+<description>2026年11月28日 16:00</description>
+</item>
+<item>
+<title>吊牌写着“100%纯羊毛”，一查羊毛含量竟为0？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384254&amp;idx=1&amp;sn=3279efe1dee853744d699d5fed50824e&amp;chksm=5c6b9a7a8ae0d80bb7729049ffa117b8e1c3e12ae19941528bf0466cd557181855fe914e977c</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384254:1</guid>
+<pubDate>Sat, 28 Nov 2026 12:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月28日 12:00</description>
+</item>
+<item>
+<title>如果恐龙发展出了工业文明，我们怎么知道？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384253&amp;idx=1&amp;sn=ab37ea8f352d6ee25e32c337901b0e96&amp;chksm=5cd16ae5a7959f70fdf47bedc6fa5a435aabba416368d65025970546d4509f2f448b16c51f7b</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384253:1</guid>
+<pubDate>Sat, 28 Nov 2026 10:00:00 +0800</pubDate>
+<author>邓思渊</author>
+<description>2026年11月28日 10:00</description>
+</item>
+<item>
+<title>美国年轻人恋爱新观：宁可单身，也不和搞 AI 的处对象</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384122&amp;idx=1&amp;sn=6c1aded240513d1f95a8b5eeba5f42f3&amp;chksm=5c9b06cc67f727f54275746fac6c89ba9fa87b8e6425120e5126415b1de2aa7e32ed581bdbf2</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384122:1</guid>
+<pubDate>Fri, 27 Nov 2026 09:00:00 +0800</pubDate>
+<author>糕级冻雾</author>
+<description>2026年11月27日 09:00</description>
+</item>
+<item>
+<title>她把鸡蛋卖给山姆，要IPO了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384122&amp;idx=2&amp;sn=c248b3db9a5d7eba7d40bee6e53c86c3&amp;chksm=5cb8ae416cd10445ac1f06b6c01e7460cc81ef5a91b62d6651a1cc8a7d953ffdd5abb17bbf5a</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384122:2</guid>
+<pubDate>Fri, 27 Nov 2026 09:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月27日 09:00</description>
+</item>
+<item>
+<title>吊牌写着“100%纯羊毛”，一查羊毛含量竟为0？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384122&amp;idx=3&amp;sn=4395e94e3238545732a08fc6ef2e9106&amp;chksm=5c77b89c78391210e0bf739f931f5cc4438cf5f470e728006f80ab1888e09148e7619c6e1dfe</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384122:3</guid>
+<pubDate>Fri, 27 Nov 2026 09:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月27日 09:00</description>
+</item>
+<item>
+<title>冬天到了，想要“出门不冷、进门不闷”，该怎么穿？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384091&amp;idx=1&amp;sn=fb6a2cc8fa4ff051af6155fc52ebe629&amp;chksm=5cbdb5661a980164dbc6a64b5fa709dd2cc483b0fa954d4c2ae698df53dca9aadc123229c158</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384091:1</guid>
+<pubDate>Thu, 26 Nov 2026 20:00:00 +0800</pubDate>
+<author>悲催的铊宝宝</author>
+<description>2026年11月26日 20:00</description>
+</item>
+<item>
+<title>全球酒店裁员潮，这次只砍坐班的</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384091&amp;idx=2&amp;sn=dc18659e0401d28c2a0fad3ae9d93893&amp;chksm=5c6b633dad1d03015205bca52172d4161862c61d498575c95ce3fbb18b2fb94ec130a41962eb</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384091:2</guid>
+<pubDate>Thu, 26 Nov 2026 20:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月26日 20:00</description>
+</item>
+<item>
+<title>棒棒糖含在嘴里就能测怀孕？有人正在设计这样的验孕棒</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384074&amp;idx=1&amp;sn=7c64bca42e0dbb492044817023abfe6d&amp;chksm=5c37703e083ad4763c36f26beb8a7eb554d092b6c500b57cdf5bd5ebff7b9f6c08348f7a5de8</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384074:1</guid>
+<pubDate>Thu, 26 Nov 2026 16:00:00 +0800</pubDate>
+<author>小飞鱼</author>
+<description>2026年11月26日 16:00</description>
+</item>
+<item>
+<title>爸妈总问AI看病？先把这篇文章发给他们（建议收藏）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384037&amp;idx=1&amp;sn=a19cd35027c9d60787d1305cbdd11446&amp;chksm=5cd37c046f0e817a9d31da8d33a86f8914b68d0f477cb2847222c685fcfb522de96a0e486a32</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384037:1</guid>
+<pubDate>Thu, 26 Nov 2026 10:00:00 +0800</pubDate>
+<author>见文末</author>
+<description>2026年11月26日 10:00</description>
+</item>
+<item>
+<title>吃九只鸡不如吃一只它！高蛋白低脂肪，外酥里嫩会爆汁</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384037&amp;idx=2&amp;sn=17e434f8d4b3d0cf1c85b2dbf06746a6&amp;chksm=5cb72c936d7296c371135269ab08b3d108c604e63d023e7e07c3215b9f300befce7bb674f6b7</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384037:2</guid>
+<pubDate>Thu, 26 Nov 2026 10:00:00 +0800</pubDate>
+<author>买手雪</author>
+<description>2026年11月26日 10:00</description>
+</item>
+<item>
+<title>离谱！水里弯折3万+次不进水！这双鞋凭什么？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652384037&amp;idx=3&amp;sn=53fb8750fcb702ac07a87f71b572efdd&amp;chksm=5c1d6315a26060cfbb03bcaea158454e929085d69a555a70c807d1ea17494fde99d8cdde0d64</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652384037:3</guid>
+<pubDate>Thu, 26 Nov 2026 10:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月26日 10:00</description>
+</item>
+<item>
+<title>AI 驯化人，是不是人驯化狗的下一集？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383945&amp;idx=1&amp;sn=ea72643a7d7fad25116ce38047a2b7a9&amp;chksm=5c60b50a3a4513f7eaccc7eefdfd1cc4df6f7ba0d514be0eb9d9d705d425f09fb6a1263af2ef</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383945:1</guid>
+<pubDate>Wed, 25 Nov 2026 16:00:00 +0800</pubDate>
+<author>邓思渊</author>
+<description>2026年11月25日 16:00</description>
+</item>
+<item>
+<title>救命！爸妈干裂粗糙的脚后跟终于被抹平了?</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383945&amp;idx=2&amp;sn=266d8f4ef6bd6ebc2449adb187ea3522&amp;chksm=5cc3e3981d99a0d8752efe5b6b7c03fbd1facf09a1ebef1f589a42ef0ca87573675b436dfe61</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383945:2</guid>
+<pubDate>Wed, 25 Nov 2026 16:00:00 +0800</pubDate>
+<author>大鱼</author>
+<description>2026年11月25日 16:00</description>
+</item>
+<item>
+<title>家里大扫除，老人这个操作把我都魂吓掉了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383945&amp;idx=3&amp;sn=7f7ed816331bd8c393da546c768155a7&amp;chksm=5c2938af16bd4fe030a9e52fa3d6112674598e07692444866f7489ce068887880b622c108537</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383945:3</guid>
+<pubDate>Wed, 25 Nov 2026 16:00:00 +0800</pubDate>
+<author>买手雅倩</author>
+<description>2026年11月25日 16:00</description>
+</item>
+<item>
+<title>首位外籍航天员作客中国空间站，最难关竟是速成中文？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383908&amp;idx=1&amp;sn=83e4ced603851ed8dba202a20cf394e2&amp;chksm=5c8c785abb6d8845f7bd85cd166dc543c90b1047da1f054c936a97592a899d2991afafdb9679</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383908:1</guid>
+<pubDate>Wed, 25 Nov 2026 08:39:49 +0800</pubDate>
+<author>百舸争流</author>
+<description>2026年11月25日 08:39</description>
+</item>
+<item>
+<title>全世界正在严肃进入中国捏捏时代。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383908&amp;idx=2&amp;sn=a4ab58d7ffe026da08d2d2f2b0009297&amp;chksm=5ceea56014bd545b89741351afd74fc09767cba8af9fb73f08175ec4b30a47bfc2e9a3801ef4</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383908:2</guid>
+<pubDate>Wed, 25 Nov 2026 08:39:49 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月25日 08:39</description>
+</item>
+<item>
+<title>为了让AI不停工，数据中心沉海底、钻矿洞，还要自己盖电厂</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383873&amp;idx=1&amp;sn=0c09f063a4e0525455b45c7910b9a362&amp;chksm=5c91358bb6874e80cad23587f63c97fc80b63d9b6c0d6e40d26ba1d4e917ba42dab7c76bd736</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383873:1</guid>
+<pubDate>Tue, 24 Nov 2026 20:00:00 +0800</pubDate>
+<author>思议</author>
+<description>2026年11月24日 20:00</description>
+</item>
+<item>
+<title>35岁后发缝宽成“高速公路”？真别怪基因！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383873&amp;idx=2&amp;sn=d084ce67a8dde576b234d2ad68c7b35a&amp;chksm=5c78a90c0ae15183214d03edc6cf49f45bf6d0896671c7b6cb03bae609b5e7dfd4bdbb8f64cf</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383873:2</guid>
+<pubDate>Tue, 24 Nov 2026 20:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月24日 20:00</description>
+</item>
+<item>
+<title>手里的事先放一放，恭喜《果壳时间》入选 Apple 播客 2026 年度精选</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383815&amp;idx=1&amp;sn=1645bb70dd95179ff2661138943a6a67&amp;chksm=5c6578d2a5f327d71b9e263e94bb1edb75e5a2c019fc86836669f5ab94a7dc8f44f29ccd57ef</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383815:1</guid>
+<pubDate>Tue, 24 Nov 2026 16:00:00 +0800</pubDate>
+<author>果壳时间</author>
+<description>2026年11月24日 16:00</description>
+</item>
+<item>
+<title>去按摩，老板说我的小腿比体育生还紧……</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383815&amp;idx=2&amp;sn=5d1285a0e5e3ad1b00890a8bf1b14546&amp;chksm=5cf7d77f6c7bf9254d53a459513e60250d1c920335e80f74f3124cf598ea77c0815c400f1019</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383815:2</guid>
+<pubDate>Tue, 24 Nov 2026 16:00:00 +0800</pubDate>
+<author>买手小咩</author>
+<description>2026年11月24日 16:00</description>
+</item>
+<item>
+<title>用“虾滑”冒充肿瘤发9.7分论文？论文工厂造假有多离谱？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383743&amp;idx=2&amp;sn=a50a5424c387f9edb269d633753edeb8&amp;chksm=5ca7d6130a920614f84bbff95437dda510248f88a01ed6987ad30cfdbb1edf366cff60d35155</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383743:2</guid>
+<pubDate>Mon, 23 Nov 2026 20:03:02 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月23日 20:03</description>
+</item>
+<item>
+<title>头痛到差点晕过去，我给AI打了通电话</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383743&amp;idx=1&amp;sn=a121132d751a1a4975ec1f3b537ea51c&amp;chksm=5c1ba7fcf6390eb727130a6aff5c39b528d48599f1e2cc6bf6942ea6a4dda1c65df282cad7df</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383743:1</guid>
+<pubDate>Mon, 23 Nov 2026 20:03:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月23日 20:03</description>
+</item>
+<item>
+<title>孩子被鞭炮声吓哭了，全家人却笑了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383592&amp;idx=1&amp;sn=44389ebdc0149467e79fc91ebbbed8c3&amp;chksm=5c619478df109d3d97a9f0981318fb1e67d0af0c91997b702ba38eb862efe2221ace4a82e4e2</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383592:1</guid>
+<pubDate>Mon, 23 Nov 2026 16:00:00 +0800</pubDate>
+<author>蔡蔡</author>
+<description>2026年11月23日 16:00</description>
+</item>
+<item>
+<title>以前被手机难住的爸妈，现在开始用AI“夺回一切”</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383582&amp;idx=1&amp;sn=770783d22cb73960ed58ff546bbe48c9&amp;chksm=5c7bd26b31358e407efd2bed8126f3d595892898d7da9ce9457bbaf95f17d93c520f53ba0d78</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383582:1</guid>
+<pubDate>Mon, 23 Nov 2026 10:00:00 +0800</pubDate>
+<author>见文末</author>
+<description>2026年11月23日 10:00</description>
+</item>
+<item>
+<title>蓝莓，对不起！是我错怪你了，没想到你能甜得这么过分……</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383582&amp;idx=2&amp;sn=3431ec588ac305d1cb604cfb740bd6cd&amp;chksm=5ce9f66b45c1f913e7cdf38abe6b1a2a0a39b149f1494d02b9d313d52978114b1838b36c751b</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383582:2</guid>
+<pubDate>Mon, 23 Nov 2026 10:00:00 +0800</pubDate>
+<author>买手小咩</author>
+<description>2026年11月23日 10:00</description>
+</item>
+<item>
+<title>战术裤是什么鬼东西？看着平平无奇，一穿上去……惊了？！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383581&amp;idx=1&amp;sn=161cecf83f082e6e69e27fb3578ee5ab&amp;chksm=5c7a529c6405422ecc021ea8c44da14533cd9a620ffddb6c05cd0ede7320b2d56ae2cc642eba</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383581:1</guid>
+<pubDate>Sun, 22 Nov 2026 16:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月22日 16:00</description>
+</item>
+<item>
+<title>热水洗头时梳头发，相当于“拔鸡毛”？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383581&amp;idx=2&amp;sn=9a5968c74b748e854528abf5b88b741c&amp;chksm=5c4d3560bde5bf1cced932216469d99411cddb1bd0fdbcbb62920a01879a086ee2a34656c1d9</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383581:2</guid>
+<pubDate>Sun, 22 Nov 2026 16:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月22日 16:00</description>
+</item>
+<item>
+<title>拿完你的拿你的！国博有哪些憋屈的“供货商们”......</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383580&amp;idx=1&amp;sn=314e19bc16d2a51c139845b9cfe0fefe&amp;chksm=5ca13ffe0c3ceb724349a145ffb1e2d05498f6d0b1a1cb64f793642877c4e786385b1575c691</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383580:1</guid>
+<pubDate>Sun, 22 Nov 2026 12:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月22日 12:00</description>
+</item>
+<item>
+<title>第一批培养猫咪李子柒的人，已赚翻</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383580&amp;idx=2&amp;sn=f705ace4e5d1cf9c48039fb9bd78f392&amp;chksm=5c0222a1f2e39ba8d49a035780d31ad8d5e0867e0a6b4c2e2d51d041566b11e5d19f256df752</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383580:2</guid>
+<pubDate>Sun, 22 Nov 2026 12:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月22日 12:00</description>
+</item>
+<item>
+<title>AI 都能生成一切了，GTA6 还在认真手搓每一坨狗屎</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383551&amp;idx=1&amp;sn=724333a3448958c0de8ff538df248ca8&amp;chksm=5ca5de0b35410f7602e1a71b32658267a19959eec9ad696612f21b86d4275e1440b75b7d7349</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383551:1</guid>
+<pubDate>Sun, 22 Nov 2026 10:00:00 +0800</pubDate>
+<author>糕级冻雾</author>
+<description>2026年11月22日 10:00</description>
+</item>
+<item>
+<title>体重没变脸却大了两圈？这口大黑锅，胶原蛋白可不背</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383551&amp;idx=2&amp;sn=01bc41d8089e6e11446cd5d95622b0bf&amp;chksm=5c96fa4aa68e53a293ade1fe10b7c0e7eaf4109ef5534fdd1e96f3088de4c999f013a578c46b</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383551:2</guid>
+<pubDate>Sun, 22 Nov 2026 10:00:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月22日 10:00</description>
+</item>
+<item>
+<title>冬天脚后跟干裂，小腿长“鱼鳞”？还真不是你皮肤缺水！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383526&amp;idx=1&amp;sn=b24411ba434d324b4bf475b8fc8feb85&amp;chksm=5cb19fb0e568376c3c3673d41b7ded8e8e836164860cc637abb4c98fe3cd9f22cbb9cee9b1fc</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383526:1</guid>
+<pubDate>Sat, 21 Nov 2026 16:00:00 +0800</pubDate>
+<author>小丸子</author>
+<description>2026年11月21日 16:00</description>
+</item>
+<item>
+<title>颠覆想象！科学家把牙线变成了“无针疫苗”，怎么做到的？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383526&amp;idx=2&amp;sn=96e59859f632eaf029464c4a9a4c0589&amp;chksm=5c58edbf0186dcaada8c5ac86be168643f28d004fd7c79f36827e4212b3be7d18d403c641d43</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383526:2</guid>
+<pubDate>Sat, 21 Nov 2026 16:00:00 +0800</pubDate>
+<author>花茶</author>
+<description>2026年11月21日 16:00</description>
+</item>
+<item>
+<title>明明体重没变，为什么年龄越大脸越宽？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383525&amp;idx=1&amp;sn=4dc69f5084bafe7e459448d7ca9afb9e&amp;chksm=5c9836ce03f90da27aa9e6b6fab06931ad0d295d1977f2466bfd28d063ebaf7ff9ddeb2b0590</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383525:1</guid>
+<pubDate>Sat, 21 Nov 2026 12:30:00 +0800</pubDate>
+<author>小丸子</author>
+<description>2026年11月21日 12:30</description>
+</item>
+<item>
+<title>女子新买的衣服竟含27%葱，难道衣服真的能吃？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652383525&amp;idx=2&amp;sn=38880f6cda55d584a2fa2355924ab4b2&amp;chksm=5cad57483b904394af77b05602102119bed202e1abdc09c3af97f991174d59fdfceb9a89ac9e</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652383525:2</guid>
+<pubDate>Sat, 21 Nov 2026 12:30:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月21日 12:30</description>
+</item>
+<item>
+<title>马斯克又要用筷子夹火箭了！这一次，他要从太空抓回一艘飞船</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652382594&amp;idx=1&amp;sn=4c7aa4d589e64a91dac4b89e1de48e4c&amp;chksm=5cb9646123976f9d3d1cf85ddb0bdfbfb919da1cfd1425aa51106f5a214982f03b67c21d80fa</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652382594:1</guid>
+<pubDate>Sat, 14 Nov 2026 10:06:00 +0800</pubDate>
+<author>跆拳道大灰狼</author>
+<description>2026年11月14日 10:06</description>
+</item>
+<item>
+<title>未来光锥闭门会纪要丨基模更强之后，AI4M怎么做？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652382594&amp;idx=2&amp;sn=0e2a255691fde68ac27953240445370b&amp;chksm=5c64e6cc5af1dd490ccdc1920b11bf017a1a6c859e3b1f01b59033492fb61a5e9bb236e4041f</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652382594:2</guid>
+<pubDate>Sat, 14 Nov 2026 10:06:00 +0800</pubDate>
+<author>未来光锥</author>
+<description>2026年11月14日 10:06</description>
+</item>
+<item>
+<title>脑部手术后，他在人脸上看到了自家猫的眼睛</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652382501&amp;idx=1&amp;sn=6cac044a2b3f295351018ddf9060327e&amp;chksm=5c6e897f4b77903c75223df950b81c2d296facf61fc3c10337d65cc05a578cd78e316c9e9c04</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652382501:1</guid>
+<pubDate>Fri, 13 Nov 2026 16:00:00 +0800</pubDate>
+<author>冷杉</author>
+<description>2026年11月13日 16:00</description>
+</item>
+<item>
+<title>为什么黄仁勋出轨直接下台，马斯克孩子都生了4个了也没事？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652382471&amp;idx=1&amp;sn=9f67743892059ae1b25c67b7cd86a7ab&amp;chksm=5c9846a9f7c9de854a7108e053d90394bd146a4e59c3ab28fd165268663cbe267fcec68bb742</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652382471:1</guid>
+<pubDate>Fri, 13 Nov 2026 12:20:57 +0800</pubDate>
+<author>玻璃酸钠</author>
+<description>2026年11月13日 12:20</description>
+</item>
+<item>
+<title>潮汕牛肉丸：牛肉丸里没有牛肉，你们疯了吧？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652382471&amp;idx=2&amp;sn=cc28f6553a6c6038b0b497b0bb5cbe1e&amp;chksm=5c60506eaa99f8f4cfb213e090ea8c71707baccf3fe68cca40383202a9112fee8807ecee4b3e</link>
+<guid isPermaLink="false">guoke:MTg1MjI3MzY2MQ==:2652382471:2</guid>
+<pubDate>Fri, 13 Nov 2026 12:20:00 +0800</pubDate>
+<author>果壳</author>
+<description>2026年11月13日 12:20</description>
+</item>
+</channel>
 </rss>

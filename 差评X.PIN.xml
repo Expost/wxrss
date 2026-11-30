@@ -1,132 +1,411 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>差评x.pin</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>差评x.pin</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Wed, 12 Nov 2025 17:01:39 +0000</lastBuildDate>
-    <item>
-      <title>火了大半年的Agent，还能整出啥新花样？</title>
-      <link>https://mp.weixin.qq.com/s/RWIEpJPBrIMaMpqdzXxyug</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/RWIEpJPBrIMaMpqdzXxyug</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>星巴克9.9一杯的时代要来了？</title>
-      <link>https://mp.weixin.qq.com/s/vcfZCYuO1RDtVLCV0LzGAg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/vcfZCYuO1RDtVLCV0LzGAg</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今日最佳：陆游气坏了。</title>
-      <link>https://mp.weixin.qq.com/s/0OOo8cYZdkSj4ZX5qQDmZA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/0OOo8cYZdkSj4ZX5qQDmZA</guid>
-      <pubDate>Sun, 09 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>便宜大几百，配置却更顶？子品牌手机开始“骑脸”自家大哥了。</title>
-      <link>https://mp.weixin.qq.com/s/F9P0ECswTBbvKkFrNavH5Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/F9P0ECswTBbvKkFrNavH5Q</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>定价是成本的490倍，数字证书怎么这么赚钱？</title>
-      <link>https://mp.weixin.qq.com/s/xvK34Y172SsBnepN6ACO2g</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/xvK34Y172SsBnepN6ACO2g</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>32.28万买智己LS9，除了洗澡还能干啥？</title>
-      <link>https://mp.weixin.qq.com/s/-cTUcYSi-xdSYCIO24lqEg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/-cTUcYSi-xdSYCIO24lqEg</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今日最佳：罗伯特最对的一集。</title>
-      <link>https://mp.weixin.qq.com/s/lgnF0ROG1X_86ikoh96OJA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/lgnF0ROG1X_86ikoh96OJA</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>聊一聊：不说名字，一句话证明你是某个游戏的重度用户。</title>
-      <link>https://mp.weixin.qq.com/s/eF4ymalmqMZvSJw_rm4vkA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/eF4ymalmqMZvSJw_rm4vkA</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>小红书内测发文件功能，三星等闪存大厂拟提价，ChatGPT内测群聊功能，Switch2或仅支持官方配件，这就是今天的其他大新闻！</title>
-      <link>https://mp.weixin.qq.com/s/EC-eNzc0FH7yvOM08kzijA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/EC-eNzc0FH7yvOM08kzijA</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>发动机热效率都快到50%了？别吹了，我看得头疼。</title>
-      <link>https://mp.weixin.qq.com/s/LFz6bA7Mh3QkT-Khl7Z-Rg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/LFz6bA7Mh3QkT-Khl7Z-Rg</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>AI进化成人的速度，可能比你想象的还慢。。。</title>
-      <link>https://mp.weixin.qq.com/s/Sf_HiLjOd3SMnZJurAHpHw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Sf_HiLjOd3SMnZJurAHpHw</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>1499元还带全向避障，大疆是真想把这台无人机卖给你。。。</title>
-      <link>https://mp.weixin.qq.com/s/NTWFSyT5n8oyWIGQo5MCNQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/NTWFSyT5n8oyWIGQo5MCNQ</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今日最佳：差点被创了。</title>
-      <link>https://mp.weixin.qq.com/s/-kL4kkvU6jUmBmSaXX0XRQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/-kL4kkvU6jUmBmSaXX0XRQ</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>聊一聊：你会买你们公司制作的产品吗？</title>
-      <link>https://mp.weixin.qq.com/s/6VBLZXpIdpFQ8TddblOA-Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/6VBLZXpIdpFQ8TddblOA-Q</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>下一代iPhone Air或推迟发布，苹果新配件1299元起售，英雄联盟比赛或大改，特斯拉项目经理离职，这就是今天的其他大新闻！</title>
-      <link>https://mp.weixin.qq.com/s/5ct0stJmzbLPaLN0I0S1wA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/5ct0stJmzbLPaLN0I0S1wA</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>才买2年就被车企“抛弃”？这群车主开始破解车机了。</title>
-      <link>https://mp.weixin.qq.com/s/2MPyaQ72M39GXQClJReySw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/2MPyaQ72M39GXQClJReySw</guid>
-      <pubDate>Tue, 11 Nov 2025 00:03:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>买得到芯片的美国科技巨头，买不到电了。</title>
-      <link>https://mp.weixin.qq.com/s/rtmDY0ylyoysCf9DBFd3sQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/rtmDY0ylyoysCf9DBFd3sQ</guid>
-      <pubDate>Tue, 11 Nov 2025 00:03:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>两个巴掌大的迷你主机卖12999，零刻是不是飘了？</title>
-      <link>https://mp.weixin.qq.com/s/SmGQJeHvp5lSl3sxVhMuKw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/SmGQJeHvp5lSl3sxVhMuKw</guid>
-      <pubDate>Tue, 11 Nov 2025 00:03:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>今日最佳：什么电视剧要抢着看。</title>
-      <link>https://mp.weixin.qq.com/s/V7-bNo48TakqhX3bSKU3kA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/V7-bNo48TakqhX3bSKU3kA</guid>
-      <pubDate>Tue, 11 Nov 2025 00:03:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>聊一聊：你的手机有啥独门绝技？</title>
-      <link>https://mp.weixin.qq.com/s/gzh_UT1Tqf9C1iFYFMxO1A</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/gzh_UT1Tqf9C1iFYFMxO1A</guid>
-      <pubDate>Tue, 11 Nov 2025 00:03:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>差评X.PIN</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>差评X.PIN 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Mon, 30 Nov 2026 21:32:59 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>因为网购踩雷实在太多，年轻人们开始买缝纫机了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711345&amp;idx=1&amp;sn=a513a161a2d3d1870fdd9ed3db151560&amp;chksm=8a4e19da86f230600ab1fcafa7c01c96cbd5cdd81722729af958906f463fc269f01588a32ac2</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711345:1</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<author>知危编辑部</author>
+<description>2026年11月30日 00:00</description>
+</item>
+<item>
+<title>年年超标年年削，欧盟又来针对国产车了？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711345&amp;idx=2&amp;sn=6ee5dc87ccd6849825a096224ec0ac15&amp;chksm=8aff4ff2a80529695bf50cbaf22a829db7df035054ab6a5a897ea3b0fbf8722302d6703cb48f</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711345:2</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月30日 00:00</description>
+</item>
+<item>
+<title>多平台已下架“纸质短剧”  ，OpenAI反诉苹果窃密，我国太空数据中心在轨技术试验平台上线，小米 18 开放预约，这就是今天的其他大新闻！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711321&amp;idx=1&amp;sn=e21e16175cb5c4bfc153f347d8c960ef&amp;chksm=8a46b07b629f76dbbf00d5faac977152c47763ed9c517e8a1f0ce47e85d1465dfb06d407e49d</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711321:1</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+<author>小黑胖</author>
+<description>2026年11月29日 00:00</description>
+</item>
+<item>
+<title>宝可梦才是AI最严厉的父亲。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711321&amp;idx=2&amp;sn=58d327573aa8a46689fe2ef8988f1c29&amp;chksm=8a9ef64e57b7ce206f582edc5129f4525325d6f9c0be44659a16a2a9be288e3f14b53a54b726</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711321:2</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月29日 00:00</description>
+</item>
+<item>
+<title>合法拥有超大尾翼？这就是新款SU7 Ultra。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711321&amp;idx=3&amp;sn=28b6bd10a6ab444f091e6783fab59c20&amp;chksm=8a8628732bc9af470753a3978838ecc7226afc18989cc334668b73b7a1a18c003929c9d92148</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711321:3</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月29日 00:00</description>
+</item>
+<item>
+<title>买了宝妈同款的创业主机后，我被人当傻子了。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711169&amp;idx=1&amp;sn=7d23870800d8c8cde88d8c4c1ddb68d1&amp;chksm=8a2fdee1bb843dfb308ae69fc220fe3d4b4222f16c604ff66562f57f5c92073ff6b1926336ea</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711169:1</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月28日 00:00</description>
+</item>
+<item>
+<title>12999元的华为Mate X8，差一点就干掉了折痕。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711169&amp;idx=2&amp;sn=8e54eb78c706a5ae35f99b90c1ca5174&amp;chksm=8a07f0691b4b58f3bae11922a924b0856fc0c50568f165b0f205dc265a7fd74beb4e60c5ad1d</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654711169:2</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月28日 00:00</description>
+</item>
+<item>
+<title>海外车企们开始自救，第一步是造“速成车”。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710958&amp;idx=1&amp;sn=da090bb19ad1309e4a16a57428226048&amp;chksm=8a21275e9c7d7e280618022a6f7db32db649219f3082d8e49d48c5c7225076a5e01c7156ffb4</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710958:1</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月27日 00:00</description>
+</item>
+<item>
+<title>价格只要大厂十分之一，国产新模型把 AI 视频卷疯了。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710780&amp;idx=1&amp;sn=fa2162df61d6c4a5319cf5a1d2403882&amp;chksm=8a6fe059897ce815bf84860b2b15368fc48b7b99287b06610ab5d11988f2fe1cf3df051e1843</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710780:1</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<author>江江</author>
+<description>2026年11月26日 00:00</description>
+</item>
+<item>
+<title>实测智谱新模型 GLM 5.4，什么叫雷霆大思考啊？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710780&amp;idx=2&amp;sn=1a2f2f444faee30f926546532be98db0&amp;chksm=8a5379fdcd645d74065462749baa25a93def584b86f0aab3e4ed963d292f5bed95280ae37590</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710780:2</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月26日 00:00</description>
+</item>
+<item>
+<title>活久见。。。几箱啤酒把后备箱下沉空间干穿了？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710780&amp;idx=3&amp;sn=3804550485cf6a574f04426d29a2452b&amp;chksm=8a4a0b0ff0321fe250ce4e60d8575504216af82040e9faea1dd9c02ed6110bfb89d3853678fe</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710780:3</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月26日 00:00</description>
+</item>
+<item>
+<title>什么叫养生的尽头，是养个机器人？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710532&amp;idx=1&amp;sn=1f100422da9e1d2eaacdfe0348406e6c&amp;chksm=8a1c2809c603fd3c046846188a38e5bb397c3b44789bb6e4023d5d2a30fdb7535491de8dc919</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710532:1</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月25日 00:00</description>
+</item>
+<item>
+<title>手机、电脑、键盘，华为今天的发布会，啥都能折一下。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710532&amp;idx=2&amp;sn=dcd71dd5292e4027c27f04702a635369&amp;chksm=8a7005e24e04992bb0a19266d8537fb76bda5a90b59dfe0c1d04cb29a9ac37376c58d0d296c9</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710532:2</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月25日 00:00</description>
+</item>
+<item>
+<title>“FSD就是现实版GTA” —— 伊隆·马斯克</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710532&amp;idx=3&amp;sn=3e22c8d9a2fc1e6a71bd29a3638c531d&amp;chksm=8a060751d463ec84d9a79013b573e9339a21d8131852fa16d1ae3523ef1889984829c116f8e7</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710532:3</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月25日 00:00</description>
+</item>
+<item>
+<title>PPT拿奖、大厂蹭量、投资人白嫖：AI黑客松快被搞臭了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710187&amp;idx=1&amp;sn=a3240db38d95cd2c8c78cac5b6944715&amp;chksm=8a11d4c4a2f8bd0592f176f6a1be571a66a67ca2028706e1de72f49caff43db4af7877f6cc39</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710187:1</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<author>知危编辑部</author>
+<description>2026年11月23日 00:00</description>
+</item>
+<item>
+<title>为什么充电器上标的100W，你永远都用不到？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710187&amp;idx=2&amp;sn=c71bfc6223e9cfbcef2a105ce72a096f&amp;chksm=8acad367b00b3e39feb59b7e3cf7a589d40f71e7640ee0ece4546b733b67b6bb94cb1cb170fc</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710187:2</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月23日 00:00</description>
+</item>
+<item>
+<title>今日最佳：这套装挺传奇的</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710187&amp;idx=3&amp;sn=01dd6a71e6cb681e9828cdf18fd6e345&amp;chksm=8aaf1927d36b43c567e607c734121c828a3a9b33ff7706a5ea4f188e8884795952ec16d2d084</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710187:3</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月23日 00:00</description>
+</item>
+<item>
+<title>聊一聊：近两年你最后悔的事。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710187&amp;idx=4&amp;sn=0d4700af9f9345309a4829dc3f42dfcb&amp;chksm=8a0c6a203372e9d07b29fdfef045f9ff0d85a926be2555f6c8a745c04ff37962de9e4b362b87</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710187:4</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<author>聊一聊</author>
+<description>2026年11月23日 00:00</description>
+</item>
+<item>
+<title>马斯克称AI行业明年或面临严重资金短缺，B站就“大肥鱼”泛滥征求意见，多家车企提醒召回短信系冒名诈骗，这就是今天的其他大新闻！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710187&amp;idx=5&amp;sn=6fcc27ee088d4780fa6cbf4eff2d4897&amp;chksm=8ab13ada2f12c6d770b89c284f52a1c5170c1c353b5523211a63972c3c3dbc7c4a907448e344</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710187:5</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<author>小黑胖</author>
+<description>2026年11月23日 00:00</description>
+</item>
+<item>
+<title>台积电暂停对陆16nm及以下订单，胰腺癌新药重大突破，Anthropic数学家宣称证明黎曼猜想，SpaceX龙飞船返航，这就是今天的其他大新闻！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710161&amp;idx=1&amp;sn=3236ba0e0fe2095450b760709bcf9ba1&amp;chksm=8a23782596065712cc25554254bf5bbd0647525aed1a71212b6a94e91a2bf3b3a02841f61a26</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710161:1</guid>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
+<author>小黑胖</author>
+<description>2026年11月22日 00:00</description>
+</item>
+<item>
+<title>想让黄仁勋当CEO？马斯克又去整顿芯片行业了。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710161&amp;idx=2&amp;sn=579f1f3b2cbe4fa3faf5def0d737fa4c&amp;chksm=8a9e714004a79ccd65b227ee0f9d0835a76bf9d440364affd06827f6afd28291ebbaf446c883</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710161:2</guid>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
+<author>差评君</author>
+<description>2026年11月22日 00:00</description>
+</item>
+<item>
+<title>家政、养老、上门理疗，还有什么是京东干不了的。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710161&amp;idx=3&amp;sn=6126e598147fd6f754c4e88ccbb1cac0&amp;chksm=8a2cf99c9b310991e03bd9a899972d75829d212966a9257134e7f2229f6243341c78605de5ec</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710161:3</guid>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月22日 00:00</description>
+</item>
+<item>
+<title>当大伙都在为 token 发愁时，豆包工作快把花费干成 0 元了？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710108&amp;idx=1&amp;sn=af30c0971b77f61e0e2a525041f1a0b5&amp;chksm=8abec466da84c3e46b675fc35321cbe9cbca5c7272c707278dbd31247ea1c7de4536b965514f</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710108:1</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月21日 00:00</description>
+</item>
+<item>
+<title>时隔六年，华为又造了个手机子品牌？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710108&amp;idx=2&amp;sn=f63ef32c5dccd77365a570e0bbddbafe&amp;chksm=8a22fa17f70ff01fba025e1fbd58d8225d6dddaa8b1bd80d977dcd342da254b58110d624ecc3</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710108:2</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥 &amp; 托尼</author>
+<description>2026年11月21日 00:00</description>
+</item>
+<item>
+<title>决定今天谁先玩到GTA6的，是30年前的一只刺猬？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710108&amp;idx=3&amp;sn=66788b208d1ea1f4e2af6555a5bfd086&amp;chksm=8aed937ade4d2f866813f80501bd9aa306cad66e7ffeab0b89e97fe35027c7154060d28991e0</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710108:3</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
+<author>小发</author>
+<description>2026年11月21日 00:00</description>
+</item>
+<item>
+<title>今日最佳：受是谁。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654710108&amp;idx=4&amp;sn=8389f8998dea875c922861a123eb86aa&amp;chksm=8a7c42ce2c9873f6a78d6cfbfda93e46d7a01244110b42359b6fb9ac93673df37d1994efb4b7</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654710108:4</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月21日 00:00</description>
+</item>
+<item>
+<title>13年烧掉上百亿，我确定GTA 6就是工业奇迹。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654709902&amp;idx=1&amp;sn=8a25e4fc4060cd74534273bff9786ef8&amp;chksm=8abc4db1a0caff012a310c81b6ffa47ea25eec3f373a087d2b5d7d9639d800f384c0222744f9</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654709902:1</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
+<author>小发</author>
+<description>2026年11月20日 00:00</description>
+</item>
+<item>
+<title>掌舵英伟达33年的老黄，塌房只花了96小时。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=1&amp;sn=496bcf44b46bbcf0206f281f59aa0a7d&amp;chksm=8ab5066d8d9a478ba595074fb60f511c39bab2e2adcf2472c4e83b86e708da4eb4f3887b705c</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:1</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:03 +0800</pubDate>
+<author>差评君</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>报价26万还要排到明年，这猴子怎么成了抢手货？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=2&amp;sn=a1380c96930082c222ed69bda6817e0d&amp;chksm=8ac8eacc876f52f0c97f30ad9fe8c81fe60119315ff4a451ad21dc6580e2f6c1a52ff297e6e3</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:2</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:03 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>聊一聊：你用过哪个贼小众、已经不在的手机品牌？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=5&amp;sn=59f76b4afd39169cd5f48881a4ff6d39&amp;chksm=8a064343334c7e49bbf73b2e8e8264ed4ae479b35ac6e196758590311b9339e198026a56f35e</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:5</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:03 +0800</pubDate>
+<author>聊一聊</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>奔驰暂停在德投资，问界新M8上市，京东98.5亿收购德国CECONOMY，未来近视手术有望降价，这是今天的其他大新闻！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=6&amp;sn=066568b34c94c78afcf377dbd5a7734f&amp;chksm=8a5e68b0d66edb2591f1fdff5b8c4165de5298ac46d8c972621b289a5e04cd5a205923a6f686</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:6</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:03 +0800</pubDate>
+<author>小黑胖</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>今日最佳：股民现状。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=4&amp;sn=adba66357d01ddfac41360f08566651b&amp;chksm=8a3dd33731dde611bbdd2b856d6d288b5cae16e957cc9bb6746c68e4316d4d023512404f06d3</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:4</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:00 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>苹果的智能家居产品，到底好不好用？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708638&amp;idx=3&amp;sn=298c52d0e252eaef7e8e25d6dc7c1be2&amp;chksm=8afd0cf1f062f599e44ca8b2c3557c1337e21489671388964ea9f249e214f6a97a53f5f52fd7</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708638:3</guid>
+<pubDate>Sat, 14 Nov 2026 00:22:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月14日 00:22</description>
+</item>
+<item>
+<title>你可以质疑百度，但这次可能真得听听李彦宏。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708377&amp;idx=1&amp;sn=c1829ad81ccb0815fa9d29140400acff&amp;chksm=8ac6fda001476cb5c95c5370aaec274ac78c65803578644627fb9718ab44600f84209a5fd4b6</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708377:1</guid>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<author>差评君</author>
+<description>2026年11月13日 00:00</description>
+</item>
+<item>
+<title>销量跌到十分之一后，玛莎拉蒂决定抱紧华为大腿？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708377&amp;idx=2&amp;sn=52b96b236fd588ea9d21067c20d84d3e&amp;chksm=8a6b08d40a5e2157b488b9eb16ca7bfae2fc51b6ad0d568fc2703294c22bf530b013cd8e05db</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708377:2</guid>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月13日 00:00</description>
+</item>
+<item>
+<title>磁带不是早就“死”了吗，怎么突然打赢复活赛了。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708377&amp;idx=3&amp;sn=39e8d6fdfc7fae3acda15a5e974dae3a&amp;chksm=8a1176eb33db5bfd9deeb1215ffa1f07ed7f8ace04a61a93d469fff8b2f93c558d86dd63c82b</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708377:3</guid>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月13日 00:00</description>
+</item>
+<item>
+<title>逼得GTA6 PC版提前发布？游戏行业这次遇到高手了。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708169&amp;idx=1&amp;sn=26840a446be1041949e33073cafe4afa&amp;chksm=8a02bea5152a201a3566bb3bdc2fcc07a745af54b0e3556bf012f74e70b318d9a73f523a248c</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708169:1</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<author>小发</author>
+<description>2026年11月12日 00:00</description>
+</item>
+<item>
+<title>只是在直路把车速开到五百，为啥现在才有车做到？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708169&amp;idx=2&amp;sn=8a533ed5b6a9a2246272ffe1f888570e&amp;chksm=8aa66c36158251db1c34e6a27ab0a914e586a455f1b341008a182fa407d1a72a58748d0e5f86</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708169:2</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月12日 00:00</description>
+</item>
+<item>
+<title>马斯克最喜欢的车，竟然要停产了。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708169&amp;idx=3&amp;sn=37161a9c36860d3c8e8daf11265821f3&amp;chksm=8a3524dd35e0ea5d86fc755aebc573054f624a39ea3dfaaae9606159bbcf33648150e7135cda</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708169:3</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<author>脖子哥</author>
+<description>2026年11月12日 00:00</description>
+</item>
+<item>
+<title>今日最佳：踢正步到拉萨。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708169&amp;idx=4&amp;sn=fbfb53a66d81abf97103300144229bf3&amp;chksm=8a27846256112cc871dbfb884e649dea1e06a9c46fae7a83e85e9ecd24bafcf8fa3a182470c4</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708169:4</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月12日 00:00</description>
+</item>
+<item>
+<title>聊一聊：你今年在哪个爱好上花的钱最多？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708169&amp;idx=5&amp;sn=60a1fc5a96f5b97362eeac6ade43f4d3&amp;chksm=8a73c805e2ac5ce14c2f574bf6248f241553c729c699d7e1ad641dab224ff45f2de1ada35e02</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708169:5</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<author>聊一聊</author>
+<description>2026年11月12日 00:00</description>
+</item>
+<item>
+<title>老外们马上要知道，什么叫“看了不烧心”了。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708053&amp;idx=1&amp;sn=242c477f79a75648cc9285675ad1a938&amp;chksm=8a72c55cda8ae83ed46776cf6887ee2ca74255adafe196990c40f9bba3280b3255aac7e87f72</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708053:1</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<author>差评君</author>
+<description>2026年11月11日 00:00</description>
+</item>
+<item>
+<title>实测完Claude Fable 5.2，我感觉A厂还在藏东西。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708053&amp;idx=2&amp;sn=b27eb7ebadd9b02d2fc97d35391c65e1&amp;chksm=8a47e947cf6cfa28729f4e2de244f425a2179248814441bad4d6713b66039a5eda288c2562e6</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708053:2</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<author>世超</author>
+<description>2026年11月11日 00:00</description>
+</item>
+<item>
+<title>上万块的机械外骨骼，真的能让你机械飞升吗？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708053&amp;idx=3&amp;sn=550111a6797d31bc9181adbb1752b663&amp;chksm=8aeaf6cc04ed0b7ad1a1005eeb6a3dd51183471035c649ee8d6f8a5ed78cd6ffe1d2eac13dd2</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708053:3</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月11日 00:00</description>
+</item>
+<item>
+<title>今日最佳：是哪吒，是云中君，是黑化小杰。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654708053&amp;idx=4&amp;sn=ccc46fa95d55dd5e99ef155d182efdca&amp;chksm=8a6fe0e92b4fd8237633f1a8829b21f5cba54e33faa69232271394ad1152d8c9a6170ed5bbcf</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654708053:4</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月11日 00:00</description>
+</item>
+<item>
+<title>本以为AI生图早就卷到头了，直到我试了试即梦的新模型。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654707628&amp;idx=1&amp;sn=aca7db4f15f3181def99181ffa2d412f&amp;chksm=8a40e8bbe9c90093456a2e007951856df7d7dabe4b8f5737ee8ae84ec232b3a3eceb6b8604eb</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654707628:1</guid>
+<pubDate>Tue, 10 Nov 2026 00:04:16 +0800</pubDate>
+<author>江江</author>
+<description>2026年11月10日 00:04</description>
+</item>
+<item>
+<title>本来没打算换机，但这几台看得我有点动摇。。。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654707628&amp;idx=2&amp;sn=56ffd8582746e0f0dc18d27d388391f8&amp;chksm=8a7b78f346ce593d7666350eb17382b2c1d85b5cedc69f81b65fb24e590bf11a7c4536bbf61e</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654707628:2</guid>
+<pubDate>Tue, 10 Nov 2026 00:04:16 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月10日 00:04</description>
+</item>
+<item>
+<title>今日最佳：马斯克拿下微博大结果。</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654707628&amp;idx=4&amp;sn=3e42b741e6cf1ae441cdf01c8ee6e06f&amp;chksm=8ace0b72084ce43b709d98b54e0d8aea3d958bd46e3bf0500ca30c1728edcd833527af557058</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654707628:4</guid>
+<pubDate>Tue, 10 Nov 2026 00:04:16 +0800</pubDate>
+<author>今日最佳</author>
+<description>2026年11月10日 00:04</description>
+</item>
+<item>
+<title>聊一聊：你多久没换过手机了？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654707628&amp;idx=5&amp;sn=ebfd0c388266ef4af3c9580fedfaaa9f&amp;chksm=8a49351137dc9cbbfc6ee39af3d004ecb4d09f9b1d9f789ea3bd049f43b75a724527db84e4b1</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654707628:5</guid>
+<pubDate>Tue, 10 Nov 2026 00:04:16 +0800</pubDate>
+<author>聊一聊</author>
+<description>2026年11月10日 00:04</description>
+</item>
+<item>
+<title>Type-C都快一统天下了，为啥墙上的插座统一不了？</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654707628&amp;idx=3&amp;sn=53c9626511c8b613c9ba4db4cbfb898c&amp;chksm=8aad2d314896c028e3d7d3c0d02b5ce08555814208f6aefbfdb72103bd70061e3378a7ab9dc9</link>
+<guid isPermaLink="false">chaping:MzA5NDc1NzQ4MA==:2654707628:3</guid>
+<pubDate>Tue, 10 Nov 2026 00:04:00 +0800</pubDate>
+<author>托尼</author>
+<description>2026年11月10日 00:04</description>
+</item>
+</channel>
 </rss>
