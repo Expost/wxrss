@@ -1,60 +1,35 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>长赢指数投资</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>长赢指数投资</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Fri, 19 Sep 2025 14:54:05 +0000</lastBuildDate>
-    <item>
-      <title>2025年7月长赢指数投资计划（三）：150买入一份；S买入一份</title>
-      <link>https://mp.weixin.qq.com/s/iJ2PcK0UqqKeWdfG99ezMQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/iJ2PcK0UqqKeWdfG99ezMQ</guid>
-      <pubDate>Sun, 17 Aug 2025 22:23:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年7月长赢指数投资计划（四）：S卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/QN7Fs0EpSlHtNr1abl3_7g</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/QN7Fs0EpSlHtNr1abl3_7g</guid>
-      <pubDate>Sun, 17 Aug 2025 22:23:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年8月长赢指数投资计划（一）：150卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/6_49OHUORlMh6P4xMHABaA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/6_49OHUORlMh6P4xMHABaA</guid>
-      <pubDate>Sun, 17 Aug 2025 22:23:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年8月长赢指数投资计划（二）：150卖出一份；S卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/KQEDtuptT6PYjfZ7SIjPGA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/KQEDtuptT6PYjfZ7SIjPGA</guid>
-      <pubDate>Fri, 22 Aug 2025 22:23:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年9月长赢指数投资计划（一）：150卖出一份；S卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/ZJqm_6MLVEfrGTGoNDMp0w</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/ZJqm_6MLVEfrGTGoNDMp0w</guid>
-      <pubDate>Mon, 01 Sep 2025 22:28:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年9月长赢指数投资计划（二）：150买入一份；S买入一份</title>
-      <link>https://mp.weixin.qq.com/s/VoX1kbvfqvubEgo9EW1qDA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/VoX1kbvfqvubEgo9EW1qDA</guid>
-      <pubDate>Thu, 04 Sep 2025 22:56:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年9月长赢指数投资计划（三）：150卖出一份；S卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/k2TlNXMgAvxCYATEmlfpew</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/k2TlNXMgAvxCYATEmlfpew</guid>
-      <pubDate>Fri, 12 Sep 2025 22:53:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>2025年9月长赢指数投资计划（四）：S计划买入一份、卖出一份</title>
-      <link>https://mp.weixin.qq.com/s/GE2euS9Omp1qZ6dbBifrVw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/GE2euS9Omp1qZ6dbBifrVw</guid>
-      <pubDate>Fri, 19 Sep 2025 22:53:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>长赢指数投资</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>长赢指数投资 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Sat, 05 Dec 2026 17:31:56 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>2026年8月长赢计划（一）（公开卖出部分）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&amp;mid=2653412892&amp;idx=1&amp;sn=9c0eba59103d52f2293e6622aac45e52&amp;chksm=8cdec2c1437756579bcb28353561ade8b47035ddbe4a36dbd910d360f72528ae9aa849d3a36b</link>
+<guid isPermaLink="false">changying:MzIwMTIzNDMwNA==:2653412892:1</guid>
+<pubDate>Mon, 24 Aug 2026 15:35:29 +0800</pubDate>
+<author>阅读 1.8万</author>
+<description>8月24日</description>
+</item>
+<item>
+<title>2026年7月长赢计划（二）（公开卖出部分）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&amp;mid=2653412886&amp;idx=1&amp;sn=16acb0439867d6ab3b2a44bfdce22efe&amp;chksm=8cc5aa9082690fc65b4bc8070724c1fb5547378ba3c55cda98bacdc17411ae881b7bef1b34f9</link>
+<guid isPermaLink="false">changying:MzIwMTIzNDMwNA==:2653412886:1</guid>
+<pubDate>Thu, 30 Jul 2026 19:55:35 +0800</pubDate>
+<author>阅读 6.2万</author>
+<description>7月30日</description>
+</item>
+<item>
+<title>2026年7月长赢投资计划（一）（卖出部分）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&amp;mid=2653412880&amp;idx=1&amp;sn=22ab0a4f6920d4b1e888fb20f9413aca&amp;chksm=8c254f5191471e1137f5d24ea043ae6e02bb8773dbebb2007dc7a460f80a3cc773b54f7d5204</link>
+<guid isPermaLink="false">changying:MzIwMTIzNDMwNA==:2653412880:1</guid>
+<pubDate>Wed, 29 Jul 2026 21:07:01 +0800</pubDate>
+<author>阅读 6.6万</author>
+<description>7月29日</description>
+</item>
+</channel>
 </rss>
