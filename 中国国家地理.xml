@@ -1,132 +1,59 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>中国国家地理</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>中国国家地理</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Thu, 23 Oct 2025 10:06:19 +0000</lastBuildDate>
-    <item>
-      <title>今天就要好事成“霜”，喜从天“降”！</title>
-      <link>https://mp.weixin.qq.com/s/IhH5J_26IYS1bGtOuPf3zA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/IhH5J_26IYS1bGtOuPf3zA</guid>
-      <pubDate>Thu, 23 Oct 2025 07:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>含“景”量极高的宝藏山城，一定要去！</title>
-      <link>https://mp.weixin.qq.com/s/g3EA6_1lkpus1qv77psOHQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/g3EA6_1lkpus1qv77psOHQ</guid>
-      <pubDate>Wed, 22 Oct 2025 17:51:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>十月误闯冰雪童话世界！</title>
-      <link>https://mp.weixin.qq.com/s/yGNKXK40M72Bbl8rkkzAhA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/yGNKXK40M72Bbl8rkkzAhA</guid>
-      <pubDate>Wed, 22 Oct 2025 17:51:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>古寺银杏，顶级秋色即将登场</title>
-      <link>https://mp.weixin.qq.com/s/sS7Es5ugl6Ot7Er6S0f4pw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/sS7Es5ugl6Ot7Er6S0f4pw</guid>
-      <pubDate>Tue, 21 Oct 2025 18:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>如果浙江福建合为“浙福省”，会有多强？</title>
-      <link>https://mp.weixin.qq.com/s/l2ga5pLBB29p8eW11Nf_Iw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/l2ga5pLBB29p8eW11Nf_Iw</guid>
-      <pubDate>Tue, 21 Oct 2025 17:19:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>库木塔格，沙漠与城市“零距离”接触的奇迹</title>
-      <link>https://mp.weixin.qq.com/s/a3SUuMPg_q2NrNt5X6-tvg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/a3SUuMPg_q2NrNt5X6-tvg</guid>
-      <pubDate>Tue, 21 Oct 2025 17:19:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>一路出色 打卡中国8大色彩秘境</title>
-      <link>https://mp.weixin.qq.com/s/rp5xyuxMF64pmu4txK8jzQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/rp5xyuxMF64pmu4txK8jzQ</guid>
-      <pubDate>Mon, 20 Oct 2025 17:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>吉林四方山，美“枫”了！</title>
-      <link>https://mp.weixin.qq.com/s/tUG-FkGcbNQ7KutkU8fBjw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/tUG-FkGcbNQ7KutkU8fBjw</guid>
-      <pubDate>Mon, 20 Oct 2025 17:05:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>中国最美的六大乡村古镇，我的梦中情村！</title>
-      <link>https://mp.weixin.qq.com/s/wQzYuWeaxE0JWm1UpdO0Nw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/wQzYuWeaxE0JWm1UpdO0Nw</guid>
-      <pubDate>Sun, 19 Oct 2025 09:03:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>各地最受欢迎的“预制菜”，全是真爱！</title>
-      <link>https://mp.weixin.qq.com/s/_fkiAVP2tw-Sylvf0cI6RQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/_fkiAVP2tw-Sylvf0cI6RQ</guid>
-      <pubDate>Fri, 17 Oct 2025 17:42:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>中国国家地理·极景中国“2025江西风景独好影像大赛”正在进行时！</title>
-      <link>https://mp.weixin.qq.com/s/MT5eOpF14pPYfHTuJH4K_A</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/MT5eOpF14pPYfHTuJH4K_A</guid>
-      <pubDate>Fri, 17 Oct 2025 17:42:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>选美中国20周年纪念版，来了！</title>
-      <link>https://mp.weixin.qq.com/s/g9jpZObqgR15MAEfMDuquw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/g9jpZObqgR15MAEfMDuquw</guid>
-      <pubDate>Thu, 16 Oct 2025 17:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>没人能拒绝光雾山的秋天！</title>
-      <link>https://mp.weixin.qq.com/s/cPvorkjIdADu06RjSwViBQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/cPvorkjIdADu06RjSwViBQ</guid>
-      <pubDate>Thu, 16 Oct 2025 17:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>长三角环线，藏着南方最美的秋天！</title>
-      <link>https://mp.weixin.qq.com/s/OPEWCF4r4A8PukLxrmIOFA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/OPEWCF4r4A8PukLxrmIOFA</guid>
-      <pubDate>Wed, 15 Oct 2025 17:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>五彩秋的浪漫，谁懂？</title>
-      <link>https://mp.weixin.qq.com/s/AUCNWmyiY1VUYQN23VQzqA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/AUCNWmyiY1VUYQN23VQzqA</guid>
-      <pubDate>Wed, 15 Oct 2025 17:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>这些城市，包甜的</title>
-      <link>https://mp.weixin.qq.com/s/RuW2cyy_EaH9erwWHLp5pA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/RuW2cyy_EaH9erwWHLp5pA</guid>
-      <pubDate>Tue, 14 Oct 2025 17:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>如果我穿越到了西夏......</title>
-      <link>https://mp.weixin.qq.com/s/sVWl_C9E_Z4Vvocua3XQ5Q</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/sVWl_C9E_Z4Vvocua3XQ5Q</guid>
-      <pubDate>Tue, 14 Oct 2025 17:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>喀纳斯打翻了大地的调色盘</title>
-      <link>https://mp.weixin.qq.com/s/3Mqi2XRVnown6R5VAgrRMg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/3Mqi2XRVnown6R5VAgrRMg</guid>
-      <pubDate>Tue, 14 Oct 2025 17:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>是时候，解锁新地图了！</title>
-      <link>https://mp.weixin.qq.com/s/YvlcDqXMoShz237AZu9tfA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/YvlcDqXMoShz237AZu9tfA</guid>
-      <pubDate>Mon, 13 Oct 2025 18:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>最北的漠河上演着最美的秋</title>
-      <link>https://mp.weixin.qq.com/s/---luNxnH51YVkFDefJUmQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/---luNxnH51YVkFDefJUmQ</guid>
-      <pubDate>Mon, 13 Oct 2025 18:45:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>中国国家地理</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>中国国家地理 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Sun, 06 Dec 2026 09:06:49 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>找到了！原来影子也有“世界之最”</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188929&amp;idx=1&amp;sn=2b11f0d635a81fde9598228c9b465ae4&amp;chksm=bc405e23d18c99056b8132ee3a782999536eb2f1b0e323fa02100f8ffcccb793916abceefb99</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188929:1</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+<author>CNG</author>
+<description>2026年12月6日 09:00</description>
+</item>
+<item>
+<title>鸟界的“黑色高定”，长这样！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188929&amp;idx=2&amp;sn=0b5ddbcf84e758c8ff2462ae3d16f283&amp;chksm=bcbc8cd836112ebcfe8f39a133a0a64a674b6b9006d11bbeede8d19142411a82dc0064fbc7e5</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188929:2</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+<author>河北</author>
+<description>2026年12月6日 09:00</description>
+</item>
+<item>
+<title>中国最美街道，堪比景区</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188928&amp;idx=1&amp;sn=a93b9365a39a262455865723c0ce58f4&amp;chksm=bcbacd5baf3ebc94a1e8ae4dfe076296c8a9459a5dea1336502eac1dc446ee3db0ea3ef9dbb3</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188928:1</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
+<author>地理君</author>
+<description>2026年12月5日 09:00</description>
+</item>
+<item>
+<title>看见生命的力量，2026中国野生生物影像年赛25项大奖揭晓！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188884&amp;idx=1&amp;sn=f17a46cf4459d31c5cc2619eb6177e8c&amp;chksm=bcbb8a81e58352572b990cbb12a914fe86e975628f12e0ea7258bb6f3854415281d96bb363c4</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188884:1</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0800</pubDate>
+<author>北京</author>
+<description>2026年12月4日 17:00</description>
+</item>
+<item>
+<title>科考旅行 | 中国少年营——南海科考首航（寒假）</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188884&amp;idx=2&amp;sn=623649f9cd7502ba1fa060905d72d9f2&amp;chksm=bccc9ddd6313be9b184ec33e25c713491ae5d65df561180e0cfc737686c285e644b9cd818280</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188884:2</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0800</pubDate>
+<author>北京</author>
+<description>2026年12月4日 17:00</description>
+</item>
+<item>
+<title>人生至少要有一个冬天去趟漠河吧！</title>
+<link>https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&amp;mid=2653188884&amp;idx=3&amp;sn=23450d5352416d22e1799dd464263843&amp;chksm=bc6455384464a085d69363408d5a28d01802fff52132e6bea0a1df48c67c08312082527ab03d</link>
+<guid isPermaLink="false">zhongguo_dili:MjM5NTA0OTU4MA==:2653188884:3</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0800</pubDate>
+<author>北京</author>
+<description>2026年12月4日 17:00</description>
+</item>
+</channel>
 </rss>
