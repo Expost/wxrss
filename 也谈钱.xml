@@ -1,126 +1,19 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
-  <channel>
-    <title>也谈钱</title>
-    <link>https://mp.weixin.qq.com</link>
-    <description>也谈钱</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Thu, 23 Oct 2025 15:48:39 +0000</lastBuildDate>
-    <item>
-      <title>小幅更新｜10 月保险清单</title>
-      <link>https://mp.weixin.qq.com/s/6KIHMI8Q2gAkLqZgVMFl3g</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/6KIHMI8Q2gAkLqZgVMFl3g</guid>
-      <pubDate>Wed, 22 Oct 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>钱花不完</title>
-      <link>https://mp.weixin.qq.com/s/JDaG3CbFo_mJ7Xx_nz31Yw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/JDaG3CbFo_mJ7Xx_nz31Yw</guid>
-      <pubDate>Mon, 20 Oct 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>防守模式</title>
-      <link>https://mp.weixin.qq.com/s/txVu-msj77UlX4xjyhMUfg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/txVu-msj77UlX4xjyhMUfg</guid>
-      <pubDate>Wed, 15 Oct 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>不开心</title>
-      <link>https://mp.weixin.qq.com/s/qH8W-cRzJ_RYwFstywRzVA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/qH8W-cRzJ_RYwFstywRzVA</guid>
-      <pubDate>Mon, 13 Oct 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>微信公众平台</title>
-      <link>https://mp.weixin.qq.com/s/d1BOF_ucVm5MdtdALkxkiA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/d1BOF_ucVm5MdtdALkxkiA</guid>
-      <pubDate>Thu, 09 Oct 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>微信公众平台</title>
-      <link>https://mp.weixin.qq.com/s/yzrg0bOxvTLV2MaTnb5RFw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/yzrg0bOxvTLV2MaTnb5RFw</guid>
-      <pubDate>Mon, 29 Sep 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>我也追了黄金…</title>
-      <link>https://mp.weixin.qq.com/s/VE3Na92ya0pfdtjJ-mA3Pg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/VE3Na92ya0pfdtjJ-mA3Pg</guid>
-      <pubDate>Wed, 24 Sep 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>大伙还记得去年今天的感受吗？| 十年之约 #38</title>
-      <link>https://mp.weixin.qq.com/s/mWnXHLLn533aNJjNN2lzUQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/mWnXHLLn533aNJjNN2lzUQ</guid>
-      <pubDate>Mon, 22 Sep 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>新趋势｜9 月保险清单</title>
-      <link>https://mp.weixin.qq.com/s/YuwpKQLrqPEdySJDD-NYHQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/YuwpKQLrqPEdySJDD-NYHQ</guid>
-      <pubDate>Wed, 17 Sep 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>再等等</title>
-      <link>https://mp.weixin.qq.com/s/bdfEqx0wdjC-VS3ifGAfqA</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/bdfEqx0wdjC-VS3ifGAfqA</guid>
-      <pubDate>Mon, 15 Sep 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>好书重读</title>
-      <link>https://mp.weixin.qq.com/s/Fb4uujGf178xi52_0URBUg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Fb4uujGf178xi52_0URBUg</guid>
-      <pubDate>Wed, 10 Sep 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>半场开香槟</title>
-      <link>https://mp.weixin.qq.com/s/wqfJYqF1TV2o-HEIRc19Xw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/wqfJYqF1TV2o-HEIRc19Xw</guid>
-      <pubDate>Mon, 08 Sep 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>轮到我躲牛市了…</title>
-      <link>https://mp.weixin.qq.com/s/0Ii-8z55FgUK0fMT0EMQDQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/0Ii-8z55FgUK0fMT0EMQDQ</guid>
-      <pubDate>Wed, 03 Sep 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>不像我｜财务自由实证 #77</title>
-      <link>https://mp.weixin.qq.com/s/HD2spb6MgYfUs6shuzZnbw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/HD2spb6MgYfUs6shuzZnbw</guid>
-      <pubDate>Mon, 01 Sep 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>赚钱赚到空虚…</title>
-      <link>https://mp.weixin.qq.com/s/YDFSJLCdGMHwNcHB2vBbrQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/YDFSJLCdGMHwNcHB2vBbrQ</guid>
-      <pubDate>Wed, 27 Aug 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>我们终于买车了</title>
-      <link>https://mp.weixin.qq.com/s/wowRB_xIrHNlaYZV0tM9wg</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/wowRB_xIrHNlaYZV0tM9wg</guid>
-      <pubDate>Mon, 25 Aug 2025 13:35:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>牛市生活指南</title>
-      <link>https://mp.weixin.qq.com/s/Nd2kqqsFgRYjmmL3JV0hXw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/Nd2kqqsFgRYjmmL3JV0hXw</guid>
-      <pubDate>Fri, 15 Aug 2025 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>帮爸妈理赔</title>
-      <link>https://mp.weixin.qq.com/s/VEsxQakewRiQEnYjLPlryQ</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/VEsxQakewRiQEnYjLPlryQ</guid>
-      <pubDate>Mon, 11 Aug 2025 13:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>不买了</title>
-      <link>https://mp.weixin.qq.com/s/CUz1S2ybdtYsKgpR6mI1hw</link>
-      <guid isPermaLink="false">https://mp.weixin.qq.com/s/CUz1S2ybdtYsKgpR6mI1hw</guid>
-      <pubDate>Thu, 07 Aug 2025 13:31:00 +0800</pubDate>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>也谈钱</title>
+<link>https://mp.weixin.qq.com/</link>
+<description>也谈钱 微信公众号文章</description>
+<language>zh-cn</language>
+<lastBuildDate>Sun, 06 Dec 2026 08:43:52 +0800</lastBuildDate>
+<generator>werss_fetch</generator>
+<item>
+<title>稳健的也亏了</title>
+<link>https://mp.weixin.qq.com/s?__biz=MzUzNjE3NzQ3Nw==&amp;mid=2247495324&amp;idx=1&amp;sn=586f594ba598d1b3d725619cb0800eee&amp;chksm=fb0e4794e0978c029c78a6f4b617e814de7351480853d847dd85bc544936fed3805f48ce6c77</link>
+<guid isPermaLink="false">yetanqian:MzUzNjE3NzQ3Nw==:2247495324:1</guid>
+<pubDate>Thu, 03 Dec 2026 13:30:00 +0800</pubDate>
+<author>也谈钱</author>
+<description>2026年12月3日 13:30</description>
+</item>
+</channel>
 </rss>
